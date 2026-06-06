@@ -1,0 +1,179 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Jun 6, 2026, 2:16:40 PM
+    Author     : acer
+*/
+
+/* --- GAYA STYLING SIDEBAR MENU (KIRI) --- */
+#menu {
+    text-align: left;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+#menu b {
+    color: #1e3c72;
+    font-size: 14px;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 5px;
+    margin-top: 10px;
+    border-bottom: 2px solid #2a5298;
+    width: 100%;
+}
+
+#menu a {
+    display: block;
+    padding: 8px 12px;
+    margin-bottom: 5px;
+    background-color: #ffffff;
+    color: #495057;
+    text-decoration: none;
+    border-radius: 4px;
+    border-left: 4px solid #ced4da;
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+#menu a:hover {
+    background-color: #e3f2fd;
+    color: #1e3c72;
+    border-left: 4px solid #2196f3;
+    padding-left: 16px;
+}
+
+/* --- GAYA STYLING DROPDOWN NAVBAR (ATAS) --- */
+nav ul {
+    background: #2a5298;
+    padding: 0 10px;
+    border-radius: 6px;
+    list-style: none;
+    position: relative;
+    display: inline-table;
+    width: 95%;
+    margin: 0;
+    text-align: left;
+}
+
+nav ul:after {
+    content: ""; 
+    clear: both; 
+    display: block;
+}
+
+nav ul li {
+    float: left;
+    position: relative;
+}
+
+nav ul li a {
+    display: block; 
+    padding: 12px 20px;
+    color: #ffffff; 
+    text-decoration: none;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+nav ul li:hover {
+    background: #1e3c72;
+}
+
+nav ul li:hover > a {
+    color: #fff;
+}
+
+/* Dropdown Tingkat 1 */
+nav ul ul {
+    display: none;
+    background: #1e3c72; 
+    border-radius: 0px 0px 4px 4px; 
+    padding: 0;
+    position: absolute; 
+    top: 100%;
+    width: 180px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.15);
+    z-index: 999;
+}
+
+nav ul li:hover > ul {
+    display: block;
+}
+
+nav ul ul li {
+    float: none;
+    border-bottom: 1px solid #2a5298;
+}
+
+nav ul ul li a {
+    padding: 10px 15px;
+    color: #e0e0e0;
+    font-size: 13px;
+}
+
+nav ul ul li a:hover {
+    background: #2a5298;
+    color: #ffffff;
+}
+
+.form-container {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.form-container h2 {
+    margin-top: 0;
+    color: #1e3c72;
+    font-size: 18px;
+}
+
+.input-control {
+    width: 90%;
+    padding: 8px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.input-control:focus {
+    border-color: #80bdff;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+}
+
+.btn {
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    font-weight: 500;
+    margin-right: 5px;
+}
+
+.btn-primary {
+    color: #fff;
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-primary:hover { background-color: #0069d9; }
+
+.btn-danger {
+    color: #fff;
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.btn-danger:hover { background-color: #c82333; }
